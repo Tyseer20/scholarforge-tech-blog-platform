@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --ink: #111827;
+  --accent: #1d4ed8;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.prose-editorial h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-top: 1.75rem;
+  margin-bottom: 0.6rem;
+  color: #0f172a;
+}
+
+.prose-editorial p {
+  line-height: 1.75;
+  margin-bottom: 1rem;
+  color: #334155;
+}
+
+.prose-editorial pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  margin: 1rem 0;
+}
